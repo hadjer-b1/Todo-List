@@ -1,70 +1,70 @@
-# Getting Started with Create React App
+# redux-react — Redux + React Todos (Course Demo)
 
-This project was bootstrapped with [Create React App](https://github.com/facebook/create-react-app).
+A small demo project for learning Redux with React. It demonstrates a simple todo list using React components and a minimal Redux store.
 
-## Available Scripts
+This repository contains the code used in the Full Stack Course exercises (Redux + React).
 
-In the project directory, you can run:
+## Quick start
 
-### `npm start`
+Prerequisites:
 
-Runs the app in the development mode.\
-Open [http://localhost:3000](http://localhost:3000) to view it in your browser.
+- Node.js (v14+ recommended)
+- npm (comes with Node)
 
-The page will reload when you make changes.\
-You may also see any lint errors in the console.
+Install dependencies and start the development server:
 
-### `npm test`
+```powershell
+npm install
+npm start
+```
 
-Launches the test runner in the interactive watch mode.\
-See the section about [running tests](https://facebook.github.io/create-react-app/docs/running-tests) for more information.
+Open http://localhost:3000 in your browser. The dev server will reload on file changes.
 
-### `npm run build`
+Run tests (if any):
 
-Builds the app for production to the `build` folder.\
-It correctly bundles React in production mode and optimizes the build for the best performance.
+```powershell
+npm test
+```
 
-The build is minified and the filenames include the hashes.\
-Your app is ready to be deployed!
+Build for production:
 
-See the section about [deployment](https://facebook.github.io/create-react-app/docs/deployment) for more information.
+```powershell
+npm run build
+```
 
-### `npm run eject`
+## Project structure
 
-**Note: this is a one-way operation. Once you `eject`, you can't go back!**
+Key files and folders (top-level `src/` shown):
 
-If you aren't satisfied with the build tool and configuration choices, you can `eject` at any time. This command will remove the single build dependency from your project.
+- `src/` — application source code
+  - `App.js`, `index.js` — app entry and root component
+  - `store.jsx` — Redux store setup
+  - `components/` — React components (e.g., `Todos.jsx`)
+  - `features/` — feature modules (e.g., `count.js`, `Note.js`, `ToDoList.js`)
+  - `styles/` — CSS files (e.g., `todoStyle.css`)
 
-Instead, it will copy all the configuration files and the transitive dependencies (webpack, Babel, ESLint, etc) right into your project so you have full control over them. All of the commands except `eject` will still work, but they will point to the copied scripts so you can tweak them. At this point you're on your own.
+Other helpful files:
 
-You don't have to ever use `eject`. The curated feature set is suitable for small and middle deployments, and you shouldn't feel obligated to use this feature. However we understand that this tool wouldn't be useful if you couldn't customize it when you are ready for it.
+- `public/` — static assets (HTML, manifest, robots)
+- `package.json` — scripts and dependencies
+- `README.md` — this file
 
-## Learn More
+## What I changed (this edit)
 
-You can learn more in the [Create React App documentation](https://facebook.github.io/create-react-app/docs/getting-started).
+- Replaced the generic Create React App README with a concise project-specific README.
+- Added quick start steps, common commands, and a succinct project structure to help you run and navigate the repo.
 
-To learn React, check out the [React documentation](https://reactjs.org/).
+## Notes and tips
 
-### Code Splitting
+- This project was created with Create React App. Most CRA scripts work as usual.
+- On Windows PowerShell, use the `powershell` commands shown above (they are the same as Unix `bash` for npm).
+- If you need to debug or extend the Redux store, check `src/store.jsx` and the feature files in `src/features/`.
 
-This section has moved here: [https://facebook.github.io/create-react-app/docs/code-splitting](https://facebook.github.io/create-react-app/docs/code-splitting)
+## Next steps (suggested)
 
-### Analyzing the Bundle Size
+- Add a short CONTRIBUTING.md if you plan to collaborate.
+- Add unit tests for reducers and key components.
 
-This section has moved here: [https://facebook.github.io/create-react-app/docs/analyzing-the-bundle-size](https://facebook.github.io/create-react-app/docs/analyzing-the-bundle-size)
+---
 
-### Making a Progressive Web App
-
-This section has moved here: [https://facebook.github.io/create-react-app/docs/making-a-progressive-web-app](https://facebook.github.io/create-react-app/docs/making-a-progressive-web-app)
-
-### Advanced Configuration
-
-This section has moved here: [https://facebook.github.io/create-react-app/docs/advanced-configuration](https://facebook.github.io/create-react-app/docs/advanced-configuration)
-
-### Deployment
-
-This section has moved here: [https://facebook.github.io/create-react-app/docs/deployment](https://facebook.github.io/create-react-app/docs/deployment)
-
-### `npm run build` fails to minify
-
-This section has moved here: [https://facebook.github.io/create-react-app/docs/troubleshooting#npm-run-build-fails-to-minify](https://facebook.github.io/create-react-app/docs/troubleshooting#npm-run-build-fails-to-minify)
+If you'd like the README to include more detail (screenshots, specific instructions for features, or contribution guidelines), tell me what you'd like and I will expand it.
